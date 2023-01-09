@@ -1,1 +1,1 @@
-# Welcome to the documentation for Miter Box!
+## Welcome to the documentation for Miter Box!
