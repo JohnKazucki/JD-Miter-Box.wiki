@@ -5,5 +5,5 @@
 https://github.com/JohnKazucki/JD-Miter-Box/releases <br />
 
 ### Have an idea for a new feature, <br />
-Or found a bug? Submit it here:
+### Or found a bug? Submit it here:
 https://github.com/JohnKazucki/JD-Miter-Box/issues <br />
