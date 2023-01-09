@@ -1,5 +1,7 @@
 # Miter Box
 
+Welcome to the documentation for Miter Box.  <br />
+MB is a set of tools designed to make accurate polymodelling quicker and easier.
 
 ## Tools
 ***
