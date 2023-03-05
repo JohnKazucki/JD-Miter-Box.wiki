@@ -55,3 +55,6 @@ It will cycle between Face, Object X/Y/Z, World X/Y/Z and back to Face alignment
 
 ## Projection Direction (N)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20Projection%20Direction.gif) <br />
+**Only available in Slide and Project modes!** <br />
+When aligning the selection to another face or axis, it can be beneficial to change the direction in which vertices are slided or projected. <br />
+By pressing N, this direction can be toggled between Base (the orientation plane) and Target (the axis or face that is being aligned to)
