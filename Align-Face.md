@@ -10,6 +10,10 @@ This allows for previewing and inspecting the result before confirming it.
 ***
 ## Mode (V)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20modes.gif) <br />
+Align Face comes with 3 modes: <br />
+* Slide: move vertices along connected edges/faces with respect to the rotation
+* Rotate: purely rotate around highlighted edge
+* Project: project vertices along base orientation to match rotation
 
 ## Angle (G)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20angle.gif) <br />
