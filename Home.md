@@ -14,3 +14,4 @@ MB is a set of tools designed to make accurate polymodelling quicker and easier.
 
 ## Preferences
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/MiterBox%20v0.0.5%20-%20addon%20preferences.gif) <br />
+Colors used for drawing the preview geometry can be fully customized in the addon preferences.
