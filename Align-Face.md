@@ -45,9 +45,13 @@ The axis around which the selection will rotate. It defaults to one of the edges
 
 ## Align to Face (F)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20align%20to%20face.gif) <br />
+By pressing F the selection can be aligned to another face in the scene. The tool will find the smallest angle between the Base Orientation and the highlighted face. <br /> 
+A yellow line will show the normal of the highlighted face at the cursor position. Keep in mind that the tool isn't always able to exactly match the orientation of the highlighted face, depending on which edge is used as the rotation axis.
 
 ## Align to Axis (F)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20align%20to%20axis.gif) <br />
+While in the Align to Face mode (F), pressing the X, Y and Z keys will align to the object and world axis instead. <br />
+It will cycle between Face, Object X/Y/Z, World X/Y/Z and back to Face alignment. (Axis depends on which associated key is pressed)
 
 ## Projection Direction (N)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20Projection%20Direction.gif) <br />
