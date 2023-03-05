@@ -19,7 +19,7 @@ Depending on the situation, each has its pros and cons. Not every parameter is a
 Only parameters that affect the current mode are shown in the tooltip UI.
 
 ## Base Orientation (B)
-![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20rotation%20axis.gif) <br />
+![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20base%20orientation.gif) <br />
 For non planar selections, the tool needs a reference plane to rotate off of. This is called the Base Orientation. <br />
 It is represented by a translucent plane and yellow line, and by default uses the active face in the selection as the reference. <br />
 By pressing B, this orientation plane can be changed to any face in the scene. But usually one of the faces in the selection suffices.
@@ -30,7 +30,7 @@ Can be adjusted by pressing G, it is represented by the yellow arc centered at t
 The arc is always the smallest angle relative to the Base Orientation.
 
 ## Angle Snapping (Ctrl)
-![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20angle.gif) <br />
+![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20Angle%20Snapping.gif) <br />
 Absolute angle snapping can be toggled by pressing the Ctrl key.
 
 ## Rotation Axis (R)
@@ -44,4 +44,4 @@ The axis around which the selection will rotate. It defaults to one of the edges
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20align%20to%20axis.gif) <br />
 
 ## Projection Direction (N)
-![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20align%20to%20axis.gif) <br />
+![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20Projection%20Direction.gif) <br />
