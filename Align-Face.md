@@ -1,9 +1,11 @@
 ## Overview
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20overview.gif) <br />
-Align Face is quite a complex tool. 
+Align Face is quite a complex tool. While some inputs are simple toggles (i.e. the current mode) others use the cursor as input.
 
-For this reason each parameter can be edited by pressing the corresponding key (for ex. G), changing the active parameter, and then pressing either the same key, <br />
-or the key for another parameter to "lock" the parameter that was being edited. This allows for previewing and inspecting the result before conforming it.
+For this reason certain parameters have a "modifying" state. This state is entered by pressing the corresponding key for that parameter. <br />
+To lock the parameter, either press the same key again, or press the key to edit another parameter (automatically locking the parameter that was being modified) <br />
+
+This allows for previewing and inspecting the result before confirming it.
 
 ***
 ## Mode (V)
