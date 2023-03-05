@@ -27,7 +27,13 @@ By pressing B, this orientation plane can be changed to any face in the scene. B
 ## Angle (G)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20angle.gif) <br />
 Can be adjusted by pressing G, it is represented by the yellow arc centered at the rotation axis. <br />
-The arc is always the smallest angle relative to the Base Orientation.
+The arc is always the smallest angle relative to the Base Orientation. <br />
+
+When not in any mode the following keys can be used to tweak the angle: <br />
+*I - reset angle to 0
+*O - reduce the angle by 45 degrees
+*P - increase the angle by 45 degrees <br />
+Especially the latter two can be used to easily offset the selection 90 degrees from another face in combination with Align to Face (F).
 
 ## Angle Snapping (Ctrl)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20Angle%20Snapping.gif) <br />
