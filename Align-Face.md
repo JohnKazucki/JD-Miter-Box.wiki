@@ -1,5 +1,7 @@
-#### Mode: Slide
+## Modes
 
-#### Mode: Rotate
+### Slide
 
-#### Mode: Project
+### Rotate
+
+### Project
