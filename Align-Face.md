@@ -17,14 +17,20 @@ Align Face comes with 3 modes: <br />
 
 Depending on the situation, each has its pros and cons.
 
+## Base Orientation (B)
+![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20rotation%20axis.gif) <br />
+For non planar selections, the tool needs a reference plane to rotate off of. This is called the Base Orientation. <br />
+It is represented by a translucent plane and yellow line, and by default uses the active face in the selection as the reference. <br />
+By pressing B, this orientation plane can be changed to any face in the scene. But usually one of the faces in the selection suffices.
+
 ## Angle (G)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20angle.gif) <br />
+Can be adjusted by pressing G, it is represented by the yellow arc centered at the rotation axis. <br />
+The arc is always the smallest angle relative to the Base Orientation.
 
 ## Rotation Axis (R)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20rotation%20axis.gif) <br />
-
-## Base Orientation (B)
-![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20rotation%20axis.gif) <br />
+The axis around which the selection will rotate. It defaults to one of the edges in the selection. But can be changed by pressing R
 
 ## Align to Face (F)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20align%20to%20face.gif) <br />
