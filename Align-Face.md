@@ -13,12 +13,17 @@ This allows for previewing and inspecting the result before confirming it.
 Align Face comes with 3 modes: <br />
 * Slide: move vertices along connected edges/faces with respect to the rotation
 * Rotate: purely rotate around highlighted edge
-* Project: project vertices along base orientation to match rotation
+* Project: project vertices along base orientation to match rotation <br />
+
+Depending on the situation, each has its pros and cons.
 
 ## Angle (G)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20angle.gif) <br />
 
 ## Rotation Axis (R)
+![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20rotation%20axis.gif) <br />
+
+## Base Orientation (B)
 ![](https://github.com/JohnKazucki/JD-Miter-Box/blob/main/git_resources/Align%20Face%20-%20rotation%20axis.gif) <br />
 
 ## Align to Face (F)
